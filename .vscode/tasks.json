@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Backend",
+      "type": "shell",
+      "command": "cd apps/backend && venv/Scripts/activate && uvicorn src.main:app --reload",
+      "problemMatcher": [],
+      "group": "none"
+    },
+    {
+      "label": "Start Frontend",
+      "type": "shell",
+      "command": "cd apps/Frontend && pnpm dev",
+      "problemMatcher": [],
+      "group": "none"
+    },
+    {
+      "label": "Install Dependencies",
+      "type": "shell",
+      "command": "pnpm install",
+      "problemMatcher": [],
+      "group": "none"
+    },
+    {
+      "label": "Backend Tests",
+      "type": "shell",
+      "command": "cd apps/backend && venv/Scripts/activate && pytest",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Frontend Tests",
+      "type": "shell",
+      "command": "cd apps/Frontend && pnpm test",
+      "problemMatcher": [],
+      "group": "test"
+    }
+  ]
+}
